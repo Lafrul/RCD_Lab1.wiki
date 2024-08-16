@@ -1,6 +1,6 @@
 # Laboratorio #1 Redes y Comunicación de datos
 ## 1. Introducción
-Hoy en dí 
+Aunque hoy en día acceder a una página web puede ser tan cotidiano para muchos, 
 
 ## 2. Montaje
 ### 2.1 Elementos de red
