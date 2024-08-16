@@ -1,6 +1,6 @@
 # Laboratorio #1 Redes y Comunicación de datos
 ## 1. Introducción
-Aunque hoy en día acceder a una página web puede ser tan cotidiano para muchos, 
+Aunque hoy en día acceder a un sitio web puede ser tan cotidiano para muchos, no todas las personas conocen todos los procesos y protocolos que hay detrás. Por eso, para el desarrollo de este desafío Fernando Pérez esta solicitando ayuda para poder acceder al sitio web de 
 
 ## 2. Montaje
 ### 2.1 Elementos de red
