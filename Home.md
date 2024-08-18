@@ -8,9 +8,9 @@ Aunque hoy en día acceder a un sitio web puede ser tan cotidiano para muchos, n
 ### 2.3 Tipos de red
 ### 2.4 Tipologías de red
 ## 3. Configuración
-### 3.1 Configuración router inalámbrico, laptops y celulares
+### 3.1 Configuración router inalámbrico
 DHCP, Contraseña
-### 3.2 Configuración switch
+### 3.2 Configuración computadores, laptops y celulares
 ### 3.3 Configuración servidores
 web y DNS
 ### 3.4 Protocolo THCP/IP y modelo OSI
