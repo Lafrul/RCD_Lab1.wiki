@@ -6,17 +6,32 @@ Aunque hoy en día acceder a un sitio web puede ser tan cotidiano para muchos, n
 ### 2.1 Cisco Packet Tracer
 ### 2.2 Elementos de red
 diferencia entre router y modem (por que se necesita el modem?)
+cables?
+
 ### 2.3 Tipos de red
 ### 2.4 Tipologías de red
 ## 3. Configuración
 ### 3.1 Configuración router inalámbrico
 En primer lugar, se configuraron los routers inalámbricos para darles un nombre, una contraseña y asignarles unas direcciones IP. Para esto, se empezó accediendo a la pestaña de configuración de cada uno de los routers para modificar su respectivo _display name_ a Wireless Router1 y Wireless Router2. Después, en la sección de interfaz inalámbrica, se le asigno un nombre a cada una de las redes (SSID) y se seleccionó la autenticación WPA2-PSK para configurar un contraseña. WPA2-PSK significa Acceso Protegido Wifi 2 - Clave Precompartida y es un mecanismo necesario para encriptar los mensajes que se envían a través de la red, debido a que la ondas electromagnéticas pueden ser muy fáciles de interceptar. La autenticación WPA2 utiliza el AES (Estándar de cifrado avanzado), el cual cifra mensajes en bloques de 128 bits y utiliza claves de 128, 192, o 256 bits para encriptar las señales. Además, aunque para la WPA2 existe un modo empresarial (EAP) y otro personal (PSK), el PSK es el más utilizado a nivel doméstico, ya que utiliza una misma contraseña para que todos los usuarios se puedan conectar a la red Wifi. [1][2][3]
 
-Consecuentemente, en la pestaña GUI se activó el servidor DHCP (Protocolo de configuración dinámica de host) y se le asignó el DNS estático del servidor de Disneyplus.com a cada uno de los routers inalámbricos. Debido a que para este diseño se trabajó con el protocolo TCP/IP y el modelo OSI, fue necesario que cada elemento de red tuviera su propia dirección IP única, una máscara de subred y una puerta de enlace predeterminada. En una red, DHCP permite que estas tres direcciones sean asignadas automáticamente, lo cual es más eficiente y evita que se repitan las direcciones IP, ya que este protocolo consta de un grupo de IPs disponibles que va asignando a los elementos cuando es necesario [4]. El resultado de la configuración de los routers inalámbricos fue el siguiente: 
+Consecuentemente, en la pestaña GUI se activó el servidor DHCP (Protocolo de configuración dinámica de host) y se le asignó el DNS estático del servidor de Disneyplus.com a cada uno de los routers inalámbricos. Debido a que para este diseño se trabajó con el protocolo TCP/IP y el modelo OSI, fue necesario que cada elemento de red tuviera su propia dirección IP única, una máscara de subred y una puerta de enlace predeterminada. En una red, DHCP permite que estas tres direcciones sean asignadas automáticamente, lo cual es más eficiente y evita que se repitan las direcciones IP, ya que este protocolo consta de un grupo de direcciones IP disponibles que va asignando a los elementos cuando es necesario [4]. El resultado de la configuración de los routers inalámbricos fue el siguiente: 
+
+![image](https://github.com/user-attachments/assets/035e5de5-ecea-455d-b307-533dffe5fea1)
+
+_Figura x. Configuración routers inalámbricos_
 
 ### 3.2 Configuración computadores, laptops y celulares
-### 3.3 Configuración servidores
-web y DNS
+Para configurar los computadores, laptops y celulares se comenzó por cambiar los nombres de cada uno de los dispositivos, y después, se conectaron a la red y se les asignaron direcciones IP. Primero que todo, para conectar los computadores por cable a sus respectivos routers inalámbricos, simplemente se activó el DHCP para que automáticamente se le asignara su dirección IP, una máscara de subred, una puerta de enlace predeterminada y el número de servidor DNS. Vale la pena aclarar que, debido a que el DNS estático del servidor de Disneyplus.com se asignó en los routers inalámbricos, al utilizar DHCP, esta misma dirección se asigna en cada uno de los nodos finales. En el caso de las laptops, para conectarlas inalámbricamente primero fue necesario ponerle el módulo WPC300N. Con el módulo puesto y el dispositivo encendido, en la ventana _PC Wireless_ de la pestaña de escritorio, cada laptop se conectó a la red de la casa respectiva seleccionando esta misma e ingresando la clave. A las laptops, nuevamente se les activó el DHCP en configuración para la asignación de las direcciones IP. Por último, para configurar los celulares, también se activo el DHCP de la misma manera, y en la sección _Wireless0_ de configuración, se seleccionó la autenticación WPA2-PSK y se ingreso tanto el nombre de la red como la contraseña para conectarlos a la red inalámbrica. [1]
+
+![image](https://github.com/user-attachments/assets/ba655ff8-2b20-44a3-b222-952e8ef300c6)
+
+_Figura x. Configuración computadores, laptops y celulares_
+
+### 3.3 Configuración PT-Cloud
+
+
+### 3.4 Configuración servidor
+DNS
 ## 4. Verificación y simulación
 ## 5. Resultados y análisis
 ## 6. Conclusiones
