@@ -10,15 +10,13 @@ diferencia entre router y modem (por que se necesita el modem?)
 ### 2.4 Tipologías de red
 ## 3. Configuración
 ### 3.1 Configuración router inalámbrico
-En primer lugar, se configuraron los routers inalámbricos para darles un nombre, una contraseña y asignarles unas direcciones IP. Para esto, se empezó accediendo a la pestaña de configuración de cada uno de los routers para modificar su respectivo _display name_ a Wireless Router1 y Wireless Router2. Consecuentemente, en la sección de interfaz inalámbrica se le asigno un nombre a cada una de las redes y se seleccionó la autenticación WPA2-PSK para configurar un contraseña. WPA2-PSK significa Acceso Protegido Wifi 2 - Clave Precompartida y es un mecanismo necesario para encriptar los mensajes que se envían a través de la red, debido a que la ondas electromagnéticas pueden ser muy fáciles de interceptar. La autenticación WPA2 utiliza el AES (Estándar de cifrado avanzado), el cual cifra mensajes en bloques de 128 bits y utiliza claves de 128, 192, o 256 bits para encriptar las señales. Además, aunque para la WPA2 existe un modo empresarial (EAP) y otro personal (PSK), el PSK es el más utilizado a nivel doméstico, ya que utiliza una misma contraseña para que todos los usuarios se puedan conectar a la red Wifi. [1][2][3]
+En primer lugar, se configuraron los routers inalámbricos para darles un nombre, una contraseña y asignarles unas direcciones IP. Para esto, se empezó accediendo a la pestaña de configuración de cada uno de los routers para modificar su respectivo _display name_ a Wireless Router1 y Wireless Router2. Después, en la sección de interfaz inalámbrica, se le asigno un nombre a cada una de las redes (SSID) y se seleccionó la autenticación WPA2-PSK para configurar un contraseña. WPA2-PSK significa Acceso Protegido Wifi 2 - Clave Precompartida y es un mecanismo necesario para encriptar los mensajes que se envían a través de la red, debido a que la ondas electromagnéticas pueden ser muy fáciles de interceptar. La autenticación WPA2 utiliza el AES (Estándar de cifrado avanzado), el cual cifra mensajes en bloques de 128 bits y utiliza claves de 128, 192, o 256 bits para encriptar las señales. Además, aunque para la WPA2 existe un modo empresarial (EAP) y otro personal (PSK), el PSK es el más utilizado a nivel doméstico, ya que utiliza una misma contraseña para que todos los usuarios se puedan conectar a la red Wifi. [1][2][3]
 
+Consecuentemente, en la pestaña GUI se activó el servidor DHCP (Protocolo de configuración dinámica de host) y se le asignó el DNS estático del servidor de Disneyplus.com a cada uno de los routers inalámbricos. Debido a que para este diseño se trabajó con el protocolo TCP/IP y el modelo OSI, fue necesario que cada elemento de red tuviera su propia dirección IP única, una máscara de subred y una puerta de enlace predeterminada. En una red, DHCP permite que estas tres direcciones sean asignadas automáticamente, lo cual es más eficiente y evita que se repitan las direcciones IP, ya que este protocolo consta de un grupo de IPs disponibles que va asignando a los elementos cuando es necesario [4]. El resultado de la configuración de los routers inalámbricos fue el siguiente: 
 
-
-DHCP, Contraseña
 ### 3.2 Configuración computadores, laptops y celulares
 ### 3.3 Configuración servidores
 web y DNS
-### 3.4 Protocolo THCP/IP y modelo OSI
 ## 4. Verificación y simulación
 ## 5. Resultados y análisis
 ## 6. Conclusiones
@@ -29,3 +27,5 @@ desafios y trabajo en equipo
 [2] “¿Qué es WEP, WPA, WPA2 y WPA3 y cuáles son sus diferencias?” Accedido el 18 de agosto de 2024. [En línea]. Disponible: https://latam.kaspersky.com/resource-center/definitions/wep-vs-wpa
 
 [3] National Institute of Standards and Technology, “FIPS 197, Advanced Encryption Standard (Aes)”, noviembre de 2001. Accedido el 18 de agosto de 2024. [En línea]. Disponible: https://doi.org/10.6028/NIST.FIPS.197
+
+[4] “Protocolo de configuración dinámica de host (DHCP)”. Microsoft Learn: Build skills that open doors in your career. Accedido el 18 de agosto de 2024. [En línea]. Disponible: https://learn.microsoft.com/es-es/windows-server/networking/technologies/dhcp/dhcp-top
