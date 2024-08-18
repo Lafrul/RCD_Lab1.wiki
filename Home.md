@@ -31,7 +31,11 @@ _Figura x. Configuración computadores, laptops y celulares_
 Para el desarrollo de este desafío se utilizó un PT-Cloud para simular el Internet, así que la primera configuración que se le hizo fue cambiar su nombre a Internet. Después, debido a que se crearon dos redes LAN conectadas a la nube con cable coaxial y un servidor conectado con cable de cobre, se le añadió un módulo PT-CLOUD-NM-1CX para que hubieran los puertos indicados para esto. Posteriormente, en la pestaña _config_ se configuró el puerto al cual se conecto el servidor (Ethernet6) para que funcionara con cable. Finalmente, en la sección _Cable_ se declaró que las señales se iban a mover entre los puertos Coaxial7 y Ethernet6, y entre los puertos Coaxial8 y Ethernet6 para que la información pudiera pasar de un lado a otro.
 
 ### 3.4 Configuración servidor
+La configuración del servidor fue una parte fundamental para que existiera el sitio de Disneyplus.com y se pudiera acceder desde todos los dispositivos en la casa de Fernando y en la casa de su hijo. Para que esto fuera posible, primero se configuró y añadió un DHCP en la pestaña de servicios con las siguientes características: 
 
+![image](https://github.com/user-attachments/assets/754e314c-16e2-4a1e-9042-a8ccddaab135)
+
+_Figura x. Configuración DHCP del servidor_
 
 ## 4. Verificación y simulación
 ## 5. Resultados y análisis
