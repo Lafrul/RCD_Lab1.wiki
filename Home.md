@@ -19,3 +19,4 @@ web y DNS
 ## 6. Conclusiones
 desafios y trabajo en equipo
 ## 7. Referencias
+[1] Cisco, "Packet Tracer – Create a Simple Network Using Packet Tracer," Cisco Networking Academy, 2018. [Online]. Available: Cisco Packet Tracer. [Accessed: Aug. 17, 2024]
