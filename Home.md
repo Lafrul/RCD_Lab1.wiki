@@ -5,6 +5,7 @@ Aunque hoy en día acceder a un sitio web puede ser tan cotidiano para muchos, n
 ## 2. Montaje
 ### 2.1 Cisco Packet Tracer
 ### 2.2 Elementos de red
+diferencia entre router y modem (por que se necesita el modem?)
 ### 2.3 Tipos de red
 ### 2.4 Tipologías de red
 ## 3. Configuración
