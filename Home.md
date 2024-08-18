@@ -28,10 +28,11 @@ Para configurar los computadores, laptops y celulares se comenzó por cambiar lo
 _Figura x. Configuración computadores, laptops y celulares_
 
 ### 3.3 Configuración PT-Cloud
-
+Para el desarrollo de este desafío se utilizó un PT-Cloud para simular el Internet, así que la primera configuración que se le hizo fue cambiar su nombre a Internet. Después, debido a que se crearon dos redes LAN conectadas a la nube con cable coaxial y un servidor conectado con cable de cobre, se le añadió un módulo PT-CLOUD-NM-1CX para que hubieran los puertos indicados para esto. Posteriormente, en la pestaña _config_ se configuró el puerto al cual se conecto el servidor (Ethernet6) para que funcionara con cable. Finalmente, en la sección _Cable_ se declaró que las señales se iban a mover entre los puertos Coaxial7 y Ethernet6, y entre los puertos Coaxial8 y Ethernet6 para que la información pudiera pasar de un lado a otro.
 
 ### 3.4 Configuración servidor
-DNS
+
+
 ## 4. Verificación y simulación
 ## 5. Resultados y análisis
 ## 6. Conclusiones
