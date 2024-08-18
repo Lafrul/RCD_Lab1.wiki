@@ -33,7 +33,7 @@ Para el desarrollo de este desafío se utilizó un PT-Cloud para simular el Inte
 ### 3.4 Configuración servidor
 La configuración del servidor fue una parte fundamental para que existiera el sitio de Disneyplus.com y se pudiera acceder desde todos los dispositivos en la casa de Fernando y en la casa de su hijo. Para que esto fuera posible, primero se configuró y añadió un DHCP en la pestaña de servicios con las siguientes características: 
 
-![image](https://github.com/user-attachments/assets/754e314c-16e2-4a1e-9042-a8ccddaab135)
+![image](https://github.com/user-attachments/assets/301e8ea8-0516-4a73-8b3c-614fbc6b5a58)
 
 _Figura x. Configuración DHCP del servidor_
 
