@@ -48,6 +48,28 @@ _Figura x. index.html del sitio web disneyplus.com_
 Luego, en la pestaña _Config_ se configuraron los ajustes globales para que la puerta de enlace predeterminada y el número de servidor DNS fueran estáticos, es decir que se pudieran ingresar manualmente. Tanto a la puerta de enlace con al DNS se les asigno la misma IP 192.168.200.200. Finalmente, en la misma pestaña se configuró el puerto _FastEthernet0_ en donde se le asignó la dirección IPv4 192.168.200.200 y la máscara de subred 255.255.255.0. [1]
 
 ## 4. Verificación y simulación
+Para verificar las conexiones y la comunicación de datos entre dos elementos, se utilizaron dos metodologías. La primera fue ingresar al _Command Prompt_ en el escritorio de alguno de los nodos finales y utilizar el comando _ping_ con la dirección IP de otro de los nodos finales. Por ejemplo, desde el _Command Prompt_ del computador PCHijo escribir "ping 192.168.200.200". Si no hay ningún problema con la comunicación de datos las perdidas serían del 0% el la respuesta sería la siguiente:
+
+![image](https://github.com/user-attachments/assets/1d4302cd-e32c-41d9-aa82-32f38279e878)
+
+_Figura x. Ping al servidor desde PCHijo_
+
+La segunda metodología fue hacer uso de las PDUs simples. Con esta función de Cisco Packet Tracer, el usuario puede hacer click en el dibujo de un sobre y después seleccionar dos dispositivos de la red. Esto hace que el programa envíe un paquete de un nodo a otro y al finalizar muestra el procedimiento y si este fue exitoso o no.
+
+En el modelo OSI, a medida que un mensaje avanza en la red, este también esta avanzando a través de las 7 capas: física, enlace de datos, red, transporte, sesión, presentación y aplicación. En cada capa, se crean grupos de datos que tienen información importante tanto de la capa actual, como de la anterior para que puedan pasar a la siguiente. Estos paquetes de información son denominados Unidad de datos de protocolo o PDU y son lo que le permite a las capas comunicarse entre sí. Como se explicó anteriormente, para el desarrollo de este laboratorio se usaron PDUs simples para enviar información de un nodo a otro y verificar su conectividad, sin embargo, Cisco Packet Tracer también cuenta con PDUs complejos y con el modo de simulación, lo cual muestra información más detallada acerca de como se mueven los datos en la red. En modo simulación, el programa hace que datos empiecen a circular por la red en un tiempo que el usuario puede controlar y a medida que los datos me mueven el programa va mostrando los PDUs como se puede ver en la siguiente imagen. [7][8]
+
+![image](https://github.com/user-attachments/assets/063eede7-1954-4060-a990-14b621905181)
+
+_Figura x. Simulación en Cisco Packet tracer_
+
+Como se puede observar en la imagen, la simulación muestra el momento del PDU, el dispositivo anterior y el actual, y el tipo de protocolo, pero también, al dar click en uno de los PDUs se muestran las capas en las que se esta moviendo la información que entra al dispositivo actual y la información que sale del dispositivo. Además, se puede dar click a cada una de las capas activas y observar los procesos exactos que están ocurriendo en la capa como se ve a continuación.
+
+![image](https://github.com/user-attachments/assets/7199cbc0-addf-4a9a-8797-790cf4e9fbbc)
+
+_Figura x. Información del PDU en SmartphoneEsposa_
+
+Debido a que este procedimiento se puede hacer para cada uno de los elementos de red, facilitó el cumplimiento del objetivo de este desafío, ya que nos permitió explorar todos los protocolos y servicios que ocurren en cada capa del modelo OSI y observar en que momento es que la información pasa por cada una de ellas.
+
 ## 5. Resultados y análisis
 ## 6. Conclusiones
 desafios y trabajo en equipo
@@ -63,3 +85,7 @@ desafios y trabajo en equipo
 [5] “¿Qué es DNS? – Introducción a DNS - AWS”. Amazon Web Services, Inc. Accedido el 18 de agosto de 2024. [En línea]. Disponible: https://aws.amazon.com/es/route53/what-is-dns/
 
 [6] El Profe Tech. Configurar SERVIDOR DNS Y WEB EN PACKET TRACER | Configurar servidor dns y http packet tracer. (27 de marzo de 2023). Accedido el 18 de agosto de 2024. [Video en línea]. Disponible: https://www.youtube.com/watch?v=GKQszQ4ZGwY
+
+[7] J. J. S. Chavez. “¿Qué es el Modelo OSI? Cómo Funciona, Capas y Utilidad”. Servicios de Ciberseguridad Para MÃ©xico y Latam | Delta Protect. Accedido el 18 de agosto de 2024. [En línea]. Disponible: https://www.deltaprotect.com/blog/modelo-osi
+
+[8]  Cisco Systems, "7.3.1.2 Packet Tracer Simulation - Exploration of TCP and UDP Instructions" Cisco Networking Academy, 2014. Accedido el 18 de agosto de 2024. [En línea]. Disponible: /mnt/data/7.3.1.2 Packet Tracer Simulation - Exploration of TCP and UDP Instructions.pdf.
