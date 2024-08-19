@@ -4,12 +4,24 @@ Aunque hoy en día acceder a un sitio web puede ser tan cotidiano para muchos, n
 
 ## 2. Montaje
 ### 2.1 Cisco Packet Tracer
+En este laboratorio se va a usar el programa Cisco Packet tracer, el cual ayudara a simular la red que se desea hacer sin nesecidad de tener un equipo fisico, ademas de ser una herramiente util y conveniente ya que con esta se tiene disponibilidad de varios tipos de dispositivos a los cuales puede ser dificil acceder de manera fisica ya sea por el costo, tiempo o cualquier otro factor.
+
+El uso de esta herramienta tambien facilitara el tiempo en configuración de los dispositivos y la obtencion y analisis de datos de manera mas rapida y eficas.
 ### 2.2 Elementos de red
-diferencia entre router y modem (por que se necesita el modem?)
-cables?
+Los elementos que se usaron para poder desarrollar la red son dos router inalámbricos para y dos cable modem para las redes WLAN de la casa aparte de los dispositivos que se conectan a la red que son entre celulares, computadores de mesa y computadores portátiles. Ahora para la parte del proveedor de servicio de streaming Disneyplus, se uso un Servidor; para conectar las tres redes se uso una nube que en este caso simularía la red de internet.
+
+Ahora, ¿Por que se utilizo un router inalámbrico y un cable modem? y ¿Cuál es la diferencia entre estos dos?.
+El router se utilizo para como tal crear la red WLAN, y el cable modem se utilizo para dar la conexión entre el router inalámbrico y la red de internet, osea para poder formar o acceder a la red WAN.
+
+Entonces, en resumidas cuentas, la función del router es la de crear una red entre los equipos, mientras que la función del cable modem es conectar esa red a internet.
 
 ### 2.3 Tipos de red
+Los tipos de red que se muestran en este laboratorio son dos redes WLAN, que son respectivamente Casa del hijo de Fernando Pérez, y Casa de Fernando Pérez, esposa e hija, y una red LAN que es la del servidor de Disneyplus, también cabe recalcar que en la red de Casa del hijo de Fernando Pérez, no todos los dispositivos están conectados de manera inalámbrica, de hecho el computador de mesa es el único conectado por medio de cable ethernet, siendo ese el unico dispositivo en esa red conectado de manera LAN aparte del servidor
+
 ### 2.4 Tipologías de red
+
+
+
 ## 3. Configuración
 ### 3.1 Configuración router inalámbrico
 En primer lugar, se configuraron los routers inalámbricos para darles un nombre, una contraseña y asignarles unas direcciones IP. Para esto, se empezó accediendo a la pestaña de configuración de cada uno de los routers para modificar su respectivo _display name_ a Wireless Router1 y Wireless Router2. Después, en la sección de interfaz inalámbrica, se le asigno un nombre a cada una de las redes (SSID) y se seleccionó la autenticación WPA2-PSK para configurar un contraseña. WPA2-PSK significa Acceso Protegido Wifi 2 - Clave Precompartida y es un mecanismo necesario para encriptar los mensajes que se envían a través de la red, debido a que la ondas electromagnéticas pueden ser muy fáciles de interceptar. La autenticación WPA2 utiliza el AES (Estándar de cifrado avanzado), el cual cifra mensajes en bloques de 128 bits y utiliza claves de 128, 192, o 256 bits para encriptar las señales. Además, aunque para la WPA2 existe un modo empresarial (EAP) y otro personal (PSK), el PSK es el más utilizado a nivel doméstico, ya que utiliza una misma contraseña para que todos los usuarios se puedan conectar a la red Wifi. [1][2][3]
