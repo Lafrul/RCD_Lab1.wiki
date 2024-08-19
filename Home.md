@@ -4,47 +4,28 @@ Aunque hoy en día acceder a un sitio web puede ser tan cotidiano para muchos, n
 
 ## 2. Montaje
 ### 2.1 Cisco Packet Tracer
-En este laboratorio se va a usar el programa Cisco Packet tracer, el cual ayudara a simular la red que se desea hacer sin nesecidad de tener un equipo fisico, ademas de ser una herramiente util y conveniente ya que con esta se tiene disponibilidad de varios tipos de dispositivos a los cuales puede ser dificil acceder de manera fisica ya sea por el costo, tiempo o cualquier otro factor.
-
-El uso de esta herramienta tambien facilitara el tiempo en configuración de los dispositivos y la obtencion y analisis de datos de manera mas rapida y eficas.
+En este laboratorio se va a usar el programa Cisco Packet Tracer, el cual ayudará a simular la red que se desea hacer sin necesidad de tener un equipo físico, además de ser una herramienta útil y conveniente, ya que con esta se tiene disponibilidad de varios tipos de dispositivos a los cuales puede ser difícil acceder de manera física ya sea por el costo, tiempo o cualquier otro factor. El uso de esta herramienta también facilitará el tiempo en configuración de los dispositivos, y la obtención y análisis de datos de manera mas rápida y eficaz.
 
 ### 2.2 Elementos de red
-Los elementos que se usaron para poder desarrollar la red son dos router inalámbricos para y dos cable modem para las redes WLAN de la casa aparte de los dispositivos que se conectan a la red que son entre celulares, computadores de mesa y computadores portátiles. Ahora para la parte del proveedor de servicio de streaming Disneyplus, se uso un Servidor; para conectar las tres redes se uso una nube que en este caso simularía la red de internet.
+Los elementos que se usaron para poder desarrollar la red son dos routers inalámbricos y dos _cable modem_ para las redes WLAN de la casa, aparte de los dispositivos que se conectan a la red que son entre celulares, computadores de mesa y laptops. Ahora, para la parte del proveedor de servicio de streaming Disneyplus, se usó un Servidor y para conectar las tres redes se usó una nube (PT-Cloud) que en este caso simularía la red de internet. [1]
 
-Ahora, ¿Por que se utilizo un router inalámbrico y un cable modem? y ¿Cuál es la diferencia entre estos dos?.
-El router se utilizo para como tal crear la red WLAN, y el cable modem se utilizo para dar la conexión entre el router inalámbrico y la red de internet, osea para poder formar o acceder a la red WAN.[9]
+Ahora, ¿Por que se utilizó un router inalámbrico y un _cable modem_? y ¿Cuál es la diferencia entre estos dos? El router se utilizó para como tal crear la red WLAN, y el _cable modem_ se utilizó para dar la conexión entre el router inalámbrico y la red de internet, es decir para poder formar o acceder a la red WAN [9]. Entonces, en resumidas cuentas, la función del router es la de crear una red entre los equipos, mientras que la función del _cable modem_ es conectar esa red a internet.
 
-Entonces, en resumidas cuentas, la función del router es la de crear una red entre los equipos, mientras que la función del cable modem es conectar esa red a internet.
+Los laptops y celulares se conectaron de manera inalámbrica al router, lo cuál se explicará posteriormente en esta wiki, en cuanto al desktop, este se conecta por medio de un cable de cobre directo desde el puerto de _FastetEhernet _a cualquiera de los puertos de Gigaethernet disponible del router. Para conectar el router con el _cable modem_ se usó un cable de cobre directo que se conectó en el puerto de internet en el router, y al puerto 1 de _cable modem_, aunque tambien se puede conectar estos dos dispositivos por cable UTP o también llamado cable trenzado. 
 
-Los dispositivos se conectan de manera inalambrica, lo cual se explicara posteriormente en esta wiki el como se conectan, en cuanto al desktop ese se conecta al router por medio de un cable de cobre directo desde el puerto de Fastetehernet a el router por cualquiera de los puertos de Gigaethernet disponible.
-
-Para conectar el router con el cable modem se uso un cable de cobre directo que se conecto en el puerto de internet en el router, y se conecto en el puerto 1 de cable modem, aunque tambien se puede conectar estos dos dispositivos por cable UTP o también llamado cable trenzado.
-
-Ahora para conectar el cable modem con la nube primero que todo se debe agregar un puerto mas a la nube ya que estamos conectando dos redes WLAN a la nube, para esto debemos hacer click en la nube para acceder a su configuracion fisica
-
-![image](https://github.com/user-attachments/assets/eabd20dc-68a4-4388-ac48-130d12e466af)
-
-Al ingresar a la pestaña fisica a la parte izquiera se mostrara un menu con diferentes modulo para agregar al cable modem, nosotros queremos agregar otro puerto coaxial para poder conectar el segundo cable modem, cabe recalcar que antes de hacer cualquier cambio fisico en los componentes la nube, se debe apagar, de lo contrario no se podra realizar algun cambio; ahora el modulo que vamos a agregar a la nube es el PT-CLOUD-NM-1CX.
-
-![image](https://github.com/user-attachments/assets/c364214a-0eb0-4b5a-88bb-a10c7d933886)
-
-Ese modulo lo vamos a arrastrar hasta alguno de los espacios disponibles y los vamos a soltar sobre eso, luego de eso procederemos a encender nuevamente la nube. Luego de cerrar la pestaña de configuración física, entonces procedemos a conectar el cable modem a la nube, con un cable coaxial conectando el cable al cable modem en su único puerto coaxial, luego lo conectamos a la nube en alguno de los puertos coaxial disponible disponibles.
-
-![image](https://github.com/user-attachments/assets/e0b2ec2e-4b9c-463a-a706-6bea2d6654fe)
-
-Ahora lo unico que nos falta por conectar a la red es el servidor, para conectar el servidor con la nube lo haremos por medio de un cable de cobre directo, el cual conectaremos en el puerto de Fastethernet del servidor y el otro extremo lo conectaremos al puerto Fastethernet de la nube.
+Ahora, para conectar los _cable modem_ con la nube primero que todo, se tuvo que agregar un puerto más a la nube, ya que se estaban conectando dos redes WLAN a la nube, como se podrá ver explicado en la sección 3.3 Configuración PT-Cloud. Después de agregar el puerto, procedimos a conectar cada _cable modem_ a la nube, con un cable coaxial conectando el cable al _cable modem_ en su único puerto coaxial y a la nube en alguno de los puertos coaxiales disponibles. Finalmente, para conectar el servidor con la nube lo se hizo por medio de un cable de cobre directo, el cual se conectó en el puerto de _FastEthernet_ del servidor y el otro extremo al puerto _FastEthernet_ de la nube.
 
 ### 2.3 Tipos de red
 
-Los tipos de red que se muestran en este laboratorio son dos redes WLAN, que son respectivamente Casa del hijo de Fernando Pérez, y Casa de Fernando Pérez, esposa e hija, y una red LAN que es la del servidor de Disneyplus, también cabe recalcar que en la red de Casa del hijo de Fernando Pérez, no todos los dispositivos están conectados de manera inalámbrica, de hecho el computador de mesa es el único conectado por medio de cable ethernet, siendo ese el unico dispositivo en esa red conectado de manera LAN aparte del servidor
+Los tipos de red que se aplicaron en este laboratorio fueron dos redes WLAN, que son respectivamente Casa del hijo de Fernando Pérez, y Casa de Fernando Pérez, esposa e hija, y una red LAN que es la del servidor de Disneyplus, también cabe recalcar que en la red de Casa del hijo de Fernando Pérez, no todos los dispositivos están conectados de manera inalámbrica, de hecho el computador de mesa es el único conectado por medio de cable ethernet, siendo ese el único dispositivo en esa red conectado de manera LAN aparte del servidor. Además, las redes de cada una de las casas funcionan como una red SOHO (Small Office Home Office).
 
 ![image](https://github.com/user-attachments/assets/40238651-bc82-4f17-8056-0a2c4f344b05)
 
+_Figura 1. Tipología de red_
+
 ### 2.4 Tipologías de red
 
-La topologia de red que se uso es la topologia de estrella, tanto para las redes WLAN, como para la red WAN, tomando como centro en las redes WLAN el Router de casa y en la red WAM la nube
-
-
+La topología de red que se usó es la topología de estrella, tanto para las redes WLAN, como para la red WAN, tomando como centro, en las redes WLAN, el router inalámbrico de cada casa, y en la red WAN, la nube.
 
 ## 3. Configuración
 ### 3.1 Configuración router inalámbrico
@@ -54,14 +35,14 @@ Consecuentemente, en la pestaña GUI se activó el servidor DHCP (Protocolo de c
 
 ![image](https://github.com/user-attachments/assets/035e5de5-ecea-455d-b307-533dffe5fea1)
 
-_Figura x. Configuración routers inalámbricos_
+_Figura 2. Configuración routers inalámbricos_
 
 ### 3.2 Configuración computadores, laptops y celulares
 Para configurar los computadores, laptops y celulares se comenzó por cambiar los nombres de cada uno de los dispositivos, y después, se conectaron a la red y se les asignaron direcciones IP. Primero que todo, para conectar los computadores por cable a sus respectivos routers inalámbricos, simplemente se activó el DHCP para que automáticamente se le asignara su dirección IP, una máscara de subred, una puerta de enlace predeterminada y la dirección de servidor DNS. Vale la pena aclarar que, debido a que el DNS estático del servidor de disneyplus.com se asignó en los routers inalámbricos, al utilizar DHCP, esta misma dirección se asigna en cada uno de los nodos finales. En el caso de las laptops, para conectarlas inalámbricamente primero fue necesario ponerle el módulo WPC300N. Con el módulo puesto y el dispositivo encendido, en la ventana _PC Wireless_ de la pestaña de escritorio, cada laptop se conectó a la red de la casa respectiva seleccionando esta misma e ingresando la clave. A las laptops, nuevamente se les activó el DHCP en configuración para la asignación de las direcciones IP. Por último, para configurar los celulares, también se activo el DHCP de la misma manera, y en la sección _Wireless0_ de configuración, se seleccionó la autenticación WPA2-PSK y se ingreso tanto el nombre de la red como la contraseña para conectarlos a la red inalámbrica. [1]
 
 ![image](https://github.com/user-attachments/assets/ba655ff8-2b20-44a3-b222-952e8ef300c6)
 
-_Figura x. Configuración computadores, laptops y celulares_
+_Figura 3. Configuración computadores, laptops y celulares_
 
 ### 3.3 Configuración PT-Cloud
 Para el desarrollo de este desafío se utilizó un PT-Cloud para simular el Internet, así que la primera configuración que se le hizo fue cambiar su nombre a Internet. Después, debido a que se crearon dos redes LAN conectadas a la nube con cable coaxial y un servidor conectado con cable de cobre, se le añadió un módulo PT-CLOUD-NM-1CX para que hubieran los puertos indicados para esto. Posteriormente, en la pestaña _config_ se configuró el puerto al cual se conecto el servidor (Ethernet6) para que funcionara con cable. Finalmente, en la sección _Cable_ se declaró que las señales se iban a mover entre los puertos Coaxial7 y Ethernet6, y entre los puertos Coaxial8 y Ethernet6 para que la información pudiera pasar de un lado a otro. [1]
@@ -71,7 +52,7 @@ La configuración del servidor fue una parte fundamental para que existiera el s
 
 ![image](https://github.com/user-attachments/assets/301e8ea8-0516-4a73-8b3c-614fbc6b5a58) [1]
 
-_Figura x. Configuración DHCP del servidor_
+_Figura 4. Configuración DHCP del servidor_
 
 Por otra parte, también se encendió el servicio DNS y se añadió uno nuevo. Para esto, se le asignó el nombre disneyplus.com y la dirección 192.168.200.200, es decir la misma dirección de servidor DNS que anteriormente se había ingresado en los demas elementos de red. El servicio de nombres de dominio o DNS, como se ha venido mencionando a lo largo de todo este informe, es un traductor que convierte los nombres de los sitios web que están hechos para que los humanos los entiendan fácilmente (como disneyplus.com) en direcciones IP que puedan leer las maquinas (como 192.168.200.200) [1][5]. 
 
@@ -79,7 +60,7 @@ Consecuentemente, se encendieron los servicios HTTP y HTTPS en la sección _HTTP
 
 ![image](https://github.com/user-attachments/assets/8e89d7d9-ec6a-4353-9a74-0a89717fc320)
 
-_Figura x. index.html del sitio web disneyplus.com_
+_Figura 5. index.html del sitio web disneyplus.com_
 
 Luego, en la pestaña _Config_ se configuraron los ajustes globales para que la puerta de enlace predeterminada y el número de servidor DNS fueran estáticos, es decir que se pudieran ingresar manualmente. Tanto a la puerta de enlace con al DNS se les asigno la misma IP 192.168.200.200. Finalmente, en la misma pestaña se configuró el puerto _FastEthernet0_ en donde se le asignó la dirección IPv4 192.168.200.200 y la máscara de subred 255.255.255.0. [1]
 
@@ -88,7 +69,7 @@ Para verificar las conexiones y la comunicación de datos entre dos elementos, s
 
 ![image](https://github.com/user-attachments/assets/1d4302cd-e32c-41d9-aa82-32f38279e878)
 
-_Figura x. Ping al servidor desde PCHijo_
+_Figura 6. Ping al servidor desde PCHijo_
 
 La segunda metodología fue hacer uso de las PDUs simples. Con esta función de Cisco Packet Tracer, el usuario puede hacer click en el dibujo de un sobre y después seleccionar dos dispositivos de la red. Esto hace que el programa envíe un paquete de un nodo a otro y al finalizar muestra el procedimiento y si este fue exitoso o no.
 
@@ -96,13 +77,13 @@ En el modelo OSI, a medida que un mensaje avanza en la red, este también esta a
 
 ![image](https://github.com/user-attachments/assets/063eede7-1954-4060-a990-14b621905181)
 
-_Figura x. Simulación en Cisco Packet tracer_
+_Figura 7. Simulación en Cisco Packet tracer_
 
 Como se puede observar en la imagen, la simulación muestra el momento del PDU, el dispositivo anterior y el actual, y el tipo de protocolo, pero también, al dar click en uno de los PDUs se muestran las capas en las que se esta moviendo la información que entra al dispositivo actual y la información que sale del dispositivo. Además, se puede dar click a cada una de las capas activas y observar los procesos exactos que están ocurriendo en la capa como se ve a continuación.
 
 ![image](https://github.com/user-attachments/assets/7199cbc0-addf-4a9a-8797-790cf4e9fbbc)
 
-_Figura x. Información del PDU en SmartphoneEsposa_
+_Figura 8. Información del PDU en SmartphoneEsposa_
 
 Debido a que este procedimiento se puede hacer para cada uno de los elementos de red, facilitó el cumplimiento del objetivo de este desafío, ya que nos permitió explorar todos los protocolos y servicios que ocurren en cada capa del modelo OSI y observar en que momento es que la información pasa por cada una de ellas.
 
