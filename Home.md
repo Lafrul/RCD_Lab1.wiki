@@ -7,18 +7,42 @@ Aunque hoy en día acceder a un sitio web puede ser tan cotidiano para muchos, n
 En este laboratorio se va a usar el programa Cisco Packet tracer, el cual ayudara a simular la red que se desea hacer sin nesecidad de tener un equipo fisico, ademas de ser una herramiente util y conveniente ya que con esta se tiene disponibilidad de varios tipos de dispositivos a los cuales puede ser dificil acceder de manera fisica ya sea por el costo, tiempo o cualquier otro factor.
 
 El uso de esta herramienta tambien facilitara el tiempo en configuración de los dispositivos y la obtencion y analisis de datos de manera mas rapida y eficas.
+
 ### 2.2 Elementos de red
 Los elementos que se usaron para poder desarrollar la red son dos router inalámbricos para y dos cable modem para las redes WLAN de la casa aparte de los dispositivos que se conectan a la red que son entre celulares, computadores de mesa y computadores portátiles. Ahora para la parte del proveedor de servicio de streaming Disneyplus, se uso un Servidor; para conectar las tres redes se uso una nube que en este caso simularía la red de internet.
 
 Ahora, ¿Por que se utilizo un router inalámbrico y un cable modem? y ¿Cuál es la diferencia entre estos dos?.
-El router se utilizo para como tal crear la red WLAN, y el cable modem se utilizo para dar la conexión entre el router inalámbrico y la red de internet, osea para poder formar o acceder a la red WAN.
+El router se utilizo para como tal crear la red WLAN, y el cable modem se utilizo para dar la conexión entre el router inalámbrico y la red de internet, osea para poder formar o acceder a la red WAN.[9]
 
 Entonces, en resumidas cuentas, la función del router es la de crear una red entre los equipos, mientras que la función del cable modem es conectar esa red a internet.
 
+Los dispositivos se conectan de manera inalambrica, lo cual se explicara posteriormente en esta wiki el como se conectan, en cuanto al desktop ese se conecta al router por medio de un cable de cobre directo desde el puerto de Fastetehernet a el router por cualquiera de los puertos de Gigaethernet disponible.
+
+Para conectar el router con el cable modem se uso un cable de cobre directo que se conecto en el puerto de internet en el router, y se conecto en el puerto 1 de cable modem, aunque tambien se puede conectar estos dos dispositivos por cable UTP o también llamado cable trenzado.
+
+Ahora para conectar el cable modem con la nube primero que todo se debe agregar un puerto mas a la nube ya que estamos conectando dos redes WLAN a la nube, para esto debemos hacer click en la nube para acceder a su configuracion fisica
+
+![image](https://github.com/user-attachments/assets/eabd20dc-68a4-4388-ac48-130d12e466af)
+
+Al ingresar a la pestaña fisica a la parte izquiera se mostrara un menu con diferentes modulo para agregar al cable modem, nosotros queremos agregar otro puerto coaxial para poder conectar el segundo cable modem, cabe recalcar que antes de hacer cualquier cambio fisico en los componentes la nube, se debe apagar, de lo contrario no se podra realizar algun cambio; ahora el modulo que vamos a agregar a la nube es el PT-CLOUD-NM-1CX.
+
+![image](https://github.com/user-attachments/assets/c364214a-0eb0-4b5a-88bb-a10c7d933886)
+
+Ese modulo lo vamos a arrastrar hasta alguno de los espacios disponibles y los vamos a soltar sobre eso, luego de eso procederemos a encender nuevamente la nube. Luego de cerrar la pestaña de configuración física, entonces procedemos a conectar el cable modem a la nube, con un cable coaxial conectando el cable al cable modem en su único puerto coaxial, luego lo conectamos a la nube en alguno de los puertos coaxial disponible disponibles.
+
+![image](https://github.com/user-attachments/assets/e0b2ec2e-4b9c-463a-a706-6bea2d6654fe)
+
+Ahora lo unico que nos falta por conectar a la red es el servidor, para conectar el servidor con la nube lo haremos por medio de un cable de cobre directo, el cual conectaremos en el puerto de Fastethernet del servidor y el otro extremo lo conectaremos al puerto Fastethernet de la nube.
+
 ### 2.3 Tipos de red
+
 Los tipos de red que se muestran en este laboratorio son dos redes WLAN, que son respectivamente Casa del hijo de Fernando Pérez, y Casa de Fernando Pérez, esposa e hija, y una red LAN que es la del servidor de Disneyplus, también cabe recalcar que en la red de Casa del hijo de Fernando Pérez, no todos los dispositivos están conectados de manera inalámbrica, de hecho el computador de mesa es el único conectado por medio de cable ethernet, siendo ese el unico dispositivo en esa red conectado de manera LAN aparte del servidor
 
+![image](https://github.com/user-attachments/assets/40238651-bc82-4f17-8056-0a2c4f344b05)
+
 ### 2.4 Tipologías de red
+
+La topologia de red que se uso es la topologia de estrella, tanto para las redes WLAN, como para la red WAN
 
 
 
@@ -101,3 +125,5 @@ desafios y trabajo en equipo
 [7] J. J. S. Chavez. “¿Qué es el Modelo OSI? Cómo Funciona, Capas y Utilidad”. Servicios de Ciberseguridad Para MÃ©xico y Latam | Delta Protect. Accedido el 18 de agosto de 2024. [En línea]. Disponible: https://www.deltaprotect.com/blog/modelo-osi
 
 [8]  Cisco Systems, "7.3.1.2 Packet Tracer Simulation - Exploration of TCP and UDP Instructions" Cisco Networking Academy, 2014. Accedido el 18 de agosto de 2024. [En línea]. Disponible: /mnt/data/7.3.1.2 Packet Tracer Simulation - Exploration of TCP and UDP Instructions.pdf.
+
+[9] “¿Cuál es la diferencia entre un módem y un router o enrutador?” Laptop-Computer, Desktops, Drucker, Tinte und Toner | HP® Deutschland. Accedido el 19 de agosto de 2024. [En línea]. Disponible: [https://www.hp.com/pe-es/shop/tech-takes/cual-es-la-diferencia-entre-un-modem-y-un-router-o-enrutador#:~:text=Un%20módem%20lleva%20el%20servicio,WiFi%20o%20un%20cable%20Ethernet.](https://www.hp.com/pe-es/shop/tech-takes/cual-es-la-diferencia-entre-un-modem-y-un-router-o-enrutador#:~:text=Un%20m%C3%B3dem%20lleva%20el%20servicio,WiFi%20o%20un%20cable%20Ethernet.)
