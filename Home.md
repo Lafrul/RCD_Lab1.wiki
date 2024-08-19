@@ -42,7 +42,7 @@ Los tipos de red que se muestran en este laboratorio son dos redes WLAN, que son
 
 ### 2.4 Tipologías de red
 
-La topologia de red que se uso es la topologia de estrella, tanto para las redes WLAN, como para la red WAN
+La topologia de red que se uso es la topologia de estrella, tanto para las redes WLAN, como para la red WAN, tomando como centro en las redes WLAN el Router de casa y en la red WAM la nube
 
 
 
@@ -107,8 +107,15 @@ _Figura x. Información del PDU en SmartphoneEsposa_
 Debido a que este procedimiento se puede hacer para cada uno de los elementos de red, facilitó el cumplimiento del objetivo de este desafío, ya que nos permitió explorar todos los protocolos y servicios que ocurren en cada capa del modelo OSI y observar en que momento es que la información pasa por cada una de ellas.
 
 ## 5. Resultados y análisis
+Como se dijo en anteriormente efectivamente los dispositivos pueden acceder al servidor y exitosamente se hizo logro conectar todas las redes WLAN y LAN de manera WAN, al mismo tiempo al enviar un PDU entre dispositivos tambien se puede ver que esta llegando el PDU al dispositivo correcto y el paquete llega hasta la 7 capa como se dijo anteriormente, acontinuacion se mostrara un como un PDU se envia desde el laptopHijo desde la red WLAN "Casa del hijo de Fernando Pérez", hasta el servido de dineyplus.
+
+![image](https://github.com/user-attachments/assets/3ac45d8f-41b8-436e-8665-308a054ad1eb)
+
+![image](https://github.com/user-attachments/assets/7198ec4d-c5b8-45ba-860f-7c9ea7eeee32)
+
+Como se puede ver en la imagen, la LaptopHijo envia el PDU primero al router para enviar el cual va a desarmar el paqute hasta la capa 3
 ## 6. Conclusiones
-desafios y trabajo en equipo
+desafíos y trabajo en equipo
 ## 7. Referencias
 [1] “Packet Tracer – Create a Simple Network Using Packet Tracer”. Accedido el 17 de agosto de 2024. [En línea]. Disponible: https://community.cisco.com/t5/switching/packet-tracer-help-what-am-i-missing-new-to-packet-tracer/td-p/3230890?attachment-id=173542
 
