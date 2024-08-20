@@ -101,36 +101,43 @@ _Figura 10. Fin PDU de LaptopHijo al servidor Disneyplus.com_
 Como se pudo observar el PDU primero es entregado hasta el router inalámbrico de la casa, el cual va a enviar el PDU a todos los dispositivos de la red y también al cable modem. Como se puede apreciar en la _Figura 10_ el paquete que se envió a los dispositivos dentro de la red es rechazado ya que no es el lugar de destino y este paquete solo alcanza a llegar hasta la capa 2 en ambos dispositivos como se puede apreciar en la _Figura 11.
 
 ![image](https://github.com/user-attachments/assets/9bf77d82-89fb-4c4b-bf35-53bb185428b3)
+
 _Figura 11 Capa dispositivos en la red._
 
-Una vez que el paquete llega al cable modem el cable modem direcciona el paquete a la nube nombrada en este proyecto como Internet, una vez que llega a internet el PDU sera direccionado al servidor (Figura 12) y en este caso el PDU llega hasta la capa 3 lo que significa que la IP de destino es la correcta como se muestra en la _Figura 13.
+Una vez que el paquete llega al cable modem el cable modem direcciona el paquete a la nube nombrada en este proyecto como Internet, una vez que llega a internet la PDU será direccionado al servidor (_Figura 12_) y en este caso la PDU llega hasta la capa 3 lo que significa que la IP de destino es la correcta como se muestra en la _Figura 13_.
 
 ![image](https://github.com/user-attachments/assets/c6382e1b-c6e6-4a98-ae4e-7f38c3a90b1e)
+
 _Figura 12, PDU en servidor._
 
 ![image](https://github.com/user-attachments/assets/e575d96b-1391-4bcd-94a5-e4f6285c4364)
+
 _Figura 13, Capa Servidor._
 
- Una vez que el servidor recibió el PDU, el lo devolverá de nuevo a Internet, y Internet enviara el PDU a las dos redes WLAN que están conectadas a el como se puede apreciar en la _Figura 14.
+Una vez que el servidor recibió la PDU, el lo devolverá de nuevo a Internet, y Internet enviara la PDU a las dos redes WLAN que están conectadas a él como se puede apreciar en la _Figura 14_.
+
 ![image](https://github.com/user-attachments/assets/3cb41d48-074a-411b-a53e-b6d02e75a9ef)
+
 _Figura 14, PDU a las dos redes WLAN._
 
-Una vez que el PDU es enviado al cable modem de las dos redes, el cable modem redirigirá el paquete al router inalámbrico, una vez que el PDU llega a los router se pudo observar el como en la red WLAN "Casa de Fernando Pérez, esposa e hija" el PDU no envió el PDU a los dispositivos de la red, debido a que el MAC no coincide con el MAC a la cual se quiere llegar (Figura 15)
+Una vez que la PDU es enviada al cable modem de las dos redes, el cable modem redirigirá el paquete al router inalámbrico, una vez que la PDU llega a los router se pudo observar el como en la red WLAN "Casa de Fernando Pérez, esposa e hija" el PDU no envió la PDU a los dispositivos de la red, debido a que la MAC no coincide con la MAC a la cual se quiere llegar (Figura 15)
 
 ![image](https://github.com/user-attachments/assets/9aa8f6ae-82bd-4683-ba7f-769d18ef7e67)
+
 _Figura 15, capa Router._
 
-Como el MAC si coincide en la red WLAN "Casa del hijo de Fernando Pérez" entonces el PDU puede pasar y el router redirigirá el PDU a todos los dispositivos en la red, para comprobar cual de todos los dispositivos es el destinatario, y como se puede apreciar en la _Figura 16._ el PDU alcanzo su destinatario siendo este la LaptopHijo, finalizando satisfactoriamente el proposito de comprobar la comunicacion entre laptopHijo y el servidor.
+Como el MAC si coincide en la red WLAN "Casa del hijo de Fernando Pérez" entonces la PDU puede pasar y el router redirigirá el PDU a todos los dispositivos en la red, para comprobar cual de todos los dispositivos es el destinatario, y como se puede apreciar en la _Figura 16._, la PDU alcanzó su destinatario siendo este la LaptopHijo, finalizando satisfactoriamente el propósito de comprobar la comunicación entre laptopHijo y el servidor.
 
 ![image](https://github.com/user-attachments/assets/74a7e8ec-8251-4bb0-8f17-816a06c11061)
+
 _Figura 16, PDU Alcanza su destino_ 
 
 ## 6. Conclusiones
 Como se menciono anteriormente se pudo comunicar exitosamente LaptopHijo con el servidor, esto también implica que si los dispositivos están correctamente conectados a la red también deberían poder acceder a la información del servidor.
 
-Algunos desafíos que se presentaron en la medida de la realización de este trabajo fue el como conectar las redes WLAN al servidor, esto debido a que el servidor no estaba configurado y tampoco se tenia conocimiento de como configurarlo, para atacar este problema se indago en algunos foros de internet y en algunos documentos de actividades guiadas de cisco hasta que finalmente se hayo el como configurar el servidor y aparte también el como configurar el DNS (Domain Name System) el cual sirve para traducir una IP a un nombre de una pagina y viceversa, que es lo que se requería para cambiar el nombre del dominio al cual se quería que acceder desde los dispositivos.
+Algunos desafíos que se presentaron en la medida de la realización de este trabajo fue el como conectar las redes WLAN al servidor, esto debido a que el servidor no estaba configurado y tampoco se tenia conocimiento de como configurarlo, para atacar este problema se indago en algunos foros de internet y en algunos documentos de actividades guiadas de cisco hasta que finalmente se hayo el como configurar el servidor y aparte también el como configurar el DNS (Domain Name System), el cual sirve para traducir una IP a un nombre de un sitio web y viceversa, que es lo que se requería para cambiar el nombre del dominio al cual se quería que acceder desde los dispositivos.
 
-Pero en la sección 3.Configuracion, mas específicamente en la sección 3.4 Configuración de servidor se muestra el como atacar este problema
+Pero en la sección 3. Configuracion, más específicamente en la sección 3.4 Configuración de servidor se muestra el como se atacó este problema.
 
 ## 7. Referencias
 [1] “Packet Tracer – Create a Simple Network Using Packet Tracer”. Accedido el 17 de agosto de 2024. [En línea]. Disponible: https://community.cisco.com/t5/switching/packet-tracer-help-what-am-i-missing-new-to-packet-tracer/td-p/3230890?attachment-id=173542
