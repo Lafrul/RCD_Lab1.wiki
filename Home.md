@@ -120,13 +120,17 @@ Una vez que el PDU es enviado al cable modem de las dos redes, el cable modem re
 ![image](https://github.com/user-attachments/assets/9aa8f6ae-82bd-4683-ba7f-769d18ef7e67)
 _Figura 15, capa Router._
 
-Como el MAC si coincide en la red WLAN "Casa del hijo de Fernando Pérez" entonces el PDU puede pasar y el router redirigirá el PDU a todos los dispositivos en la red, para comprobar cual de todos los dispositivos es el destinatario, y como se puede apreciar en la _Figura 16._ el PDU alcanzo su destinatario siendo este la LaptopHijo
+Como el MAC si coincide en la red WLAN "Casa del hijo de Fernando Pérez" entonces el PDU puede pasar y el router redirigirá el PDU a todos los dispositivos en la red, para comprobar cual de todos los dispositivos es el destinatario, y como se puede apreciar en la _Figura 16._ el PDU alcanzo su destinatario siendo este la LaptopHijo, finalizando satisfactoriamente el proposito de comprobar la comunicacion entre laptopHijo y el servidor.
 
 ![image](https://github.com/user-attachments/assets/74a7e8ec-8251-4bb0-8f17-816a06c11061)
 _Figura 16, PDU Alcanza su destino_ 
 
 ## 6. Conclusiones
-desafíos y trabajo en equipo
+Como se menciono anteriormente se pudo comunicar exitosamente LaptopHijo con el servidor, esto también implica que si los dispositivos están correctamente conectados a la red también deberían poder acceder a la información del servidor.
+
+Algunos desafíos que se presentaron en la medida de la realización de este trabajo fue el como conectar las redes WLAN al servidor, esto debido a que el servidor no estaba configurado y tampoco se tenia conocimiento de como configurarlo, para atacar este problema se indago en algunos foros de internet y en algunos documentos de actividades guiadas de cisco hasta que finalmente se hayo el como configurar el servidor y aparte también el como configurar el DNS (Domain Name System) el cual sirve para traducir una IP a un nombre de una pagina y viceversa, que es lo que se requería para cambiar el nombre del dominio al cual se quería que acceder desde los dispositivos.
+
+Pero en la sección 3.Configuracion, mas específicamente en la sección 3.4 Configuración de servidor se muestra el como atacar este problema
 
 ## 7. Referencias
 [1] “Packet Tracer – Create a Simple Network Using Packet Tracer”. Accedido el 17 de agosto de 2024. [En línea]. Disponible: https://community.cisco.com/t5/switching/packet-tracer-help-what-am-i-missing-new-to-packet-tracer/td-p/3230890?attachment-id=173542
