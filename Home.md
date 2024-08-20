@@ -139,6 +139,8 @@ Algunos desafíos que se presentaron en la medida de la realización de este tra
 
 Pero en la sección 3. Configuracion, más específicamente en la sección 3.4 Configuración de servidor se muestra el como se atacó este problema.
 
+Los retos asignados en el equipo fueron cumplidos con algunos retos técnicos de por medio pero se cumplieron de manera satisfactoria los retos asignados.
+
 ## 7. Referencias
 [1] “Packet Tracer – Create a Simple Network Using Packet Tracer”. Accedido el 17 de agosto de 2024. [En línea]. Disponible: https://community.cisco.com/t5/switching/packet-tracer-help-what-am-i-missing-new-to-packet-tracer/td-p/3230890?attachment-id=173542
 
